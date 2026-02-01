@@ -1,0 +1,14 @@
+C:\Users\gabri\OneDrive\Desktop\PXLC#\c#EssentialsProjecten\Openvlachte\Openvlachte\bin\Debug\net8.0\Openvlachte.exe
+C:\Users\gabri\OneDrive\Desktop\PXLC#\c#EssentialsProjecten\Openvlachte\Openvlachte\bin\Debug\net8.0\Openvlachte.deps.json
+C:\Users\gabri\OneDrive\Desktop\PXLC#\c#EssentialsProjecten\Openvlachte\Openvlachte\bin\Debug\net8.0\Openvlachte.runtimeconfig.json
+C:\Users\gabri\OneDrive\Desktop\PXLC#\c#EssentialsProjecten\Openvlachte\Openvlachte\bin\Debug\net8.0\Openvlachte.dll
+C:\Users\gabri\OneDrive\Desktop\PXLC#\c#EssentialsProjecten\Openvlachte\Openvlachte\bin\Debug\net8.0\Openvlachte.pdb
+C:\Users\gabri\OneDrive\Desktop\PXLC#\c#EssentialsProjecten\Openvlachte\Openvlachte\obj\Debug\net8.0\Openvlachte.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gabri\OneDrive\Desktop\PXLC#\c#EssentialsProjecten\Openvlachte\Openvlachte\obj\Debug\net8.0\Openvlachte.AssemblyInfoInputs.cache
+C:\Users\gabri\OneDrive\Desktop\PXLC#\c#EssentialsProjecten\Openvlachte\Openvlachte\obj\Debug\net8.0\Openvlachte.AssemblyInfo.cs
+C:\Users\gabri\OneDrive\Desktop\PXLC#\c#EssentialsProjecten\Openvlachte\Openvlachte\obj\Debug\net8.0\Openvlachte.csproj.CoreCompileInputs.cache
+C:\Users\gabri\OneDrive\Desktop\PXLC#\c#EssentialsProjecten\Openvlachte\Openvlachte\obj\Debug\net8.0\Openvlachte.dll
+C:\Users\gabri\OneDrive\Desktop\PXLC#\c#EssentialsProjecten\Openvlachte\Openvlachte\obj\Debug\net8.0\refint\Openvlachte.dll
+C:\Users\gabri\OneDrive\Desktop\PXLC#\c#EssentialsProjecten\Openvlachte\Openvlachte\obj\Debug\net8.0\Openvlachte.pdb
+C:\Users\gabri\OneDrive\Desktop\PXLC#\c#EssentialsProjecten\Openvlachte\Openvlachte\obj\Debug\net8.0\Openvlachte.genruntimeconfig.cache
+C:\Users\gabri\OneDrive\Desktop\PXLC#\c#EssentialsProjecten\Openvlachte\Openvlachte\obj\Debug\net8.0\ref\Openvlachte.dll

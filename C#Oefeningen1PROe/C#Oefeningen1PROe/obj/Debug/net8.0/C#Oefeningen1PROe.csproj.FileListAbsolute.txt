@@ -1,0 +1,15 @@
+C:\Users\gabri\OneDrive\Desktop\PXLC#\C#Oefeningen1PROe\C#Oefeningen1PROe\bin\Debug\net8.0\C#Oefeningen1PROe.exe
+C:\Users\gabri\OneDrive\Desktop\PXLC#\C#Oefeningen1PROe\C#Oefeningen1PROe\bin\Debug\net8.0\C#Oefeningen1PROe.deps.json
+C:\Users\gabri\OneDrive\Desktop\PXLC#\C#Oefeningen1PROe\C#Oefeningen1PROe\bin\Debug\net8.0\C#Oefeningen1PROe.runtimeconfig.json
+C:\Users\gabri\OneDrive\Desktop\PXLC#\C#Oefeningen1PROe\C#Oefeningen1PROe\bin\Debug\net8.0\C#Oefeningen1PROe.dll
+C:\Users\gabri\OneDrive\Desktop\PXLC#\C#Oefeningen1PROe\C#Oefeningen1PROe\bin\Debug\net8.0\C#Oefeningen1PROe.pdb
+C:\Users\gabri\OneDrive\Desktop\PXLC#\C#Oefeningen1PROe\C#Oefeningen1PROe\obj\Debug\net8.0\C#Oefeningen1PROe.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gabri\OneDrive\Desktop\PXLC#\C#Oefeningen1PROe\C#Oefeningen1PROe\obj\Debug\net8.0\C#Oefeningen1PROe.AssemblyInfoInputs.cache
+C:\Users\gabri\OneDrive\Desktop\PXLC#\C#Oefeningen1PROe\C#Oefeningen1PROe\obj\Debug\net8.0\C#Oefeningen1PROe.AssemblyInfo.cs
+C:\Users\gabri\OneDrive\Desktop\PXLC#\C#Oefeningen1PROe\C#Oefeningen1PROe\obj\Debug\net8.0\C#Oefeningen1PROe.csproj.CoreCompileInputs.cache
+C:\Users\gabri\OneDrive\Desktop\PXLC#\C#Oefeningen1PROe\C#Oefeningen1PROe\obj\Debug\net8.0\C#Oefeningen1PROe.sourcelink.json
+C:\Users\gabri\OneDrive\Desktop\PXLC#\C#Oefeningen1PROe\C#Oefeningen1PROe\obj\Debug\net8.0\C#Oefeningen1PROe.dll
+C:\Users\gabri\OneDrive\Desktop\PXLC#\C#Oefeningen1PROe\C#Oefeningen1PROe\obj\Debug\net8.0\refint\C#Oefeningen1PROe.dll
+C:\Users\gabri\OneDrive\Desktop\PXLC#\C#Oefeningen1PROe\C#Oefeningen1PROe\obj\Debug\net8.0\C#Oefeningen1PROe.pdb
+C:\Users\gabri\OneDrive\Desktop\PXLC#\C#Oefeningen1PROe\C#Oefeningen1PROe\obj\Debug\net8.0\C#Oefeningen1PROe.genruntimeconfig.cache
+C:\Users\gabri\OneDrive\Desktop\PXLC#\C#Oefeningen1PROe\C#Oefeningen1PROe\obj\Debug\net8.0\ref\C#Oefeningen1PROe.dll

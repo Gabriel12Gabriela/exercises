@@ -1,0 +1,14 @@
+C:\Users\gabri\OneDrive\Desktop\PXLC#\MonitoraatOefeningen\MonitoraatOefeningen\bin\Debug\net8.0\MonitoraatOefeningen.exe
+C:\Users\gabri\OneDrive\Desktop\PXLC#\MonitoraatOefeningen\MonitoraatOefeningen\bin\Debug\net8.0\MonitoraatOefeningen.deps.json
+C:\Users\gabri\OneDrive\Desktop\PXLC#\MonitoraatOefeningen\MonitoraatOefeningen\bin\Debug\net8.0\MonitoraatOefeningen.runtimeconfig.json
+C:\Users\gabri\OneDrive\Desktop\PXLC#\MonitoraatOefeningen\MonitoraatOefeningen\bin\Debug\net8.0\MonitoraatOefeningen.dll
+C:\Users\gabri\OneDrive\Desktop\PXLC#\MonitoraatOefeningen\MonitoraatOefeningen\bin\Debug\net8.0\MonitoraatOefeningen.pdb
+C:\Users\gabri\OneDrive\Desktop\PXLC#\MonitoraatOefeningen\MonitoraatOefeningen\obj\Debug\net8.0\MonitoraatOefeningen.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gabri\OneDrive\Desktop\PXLC#\MonitoraatOefeningen\MonitoraatOefeningen\obj\Debug\net8.0\MonitoraatOefeningen.AssemblyInfoInputs.cache
+C:\Users\gabri\OneDrive\Desktop\PXLC#\MonitoraatOefeningen\MonitoraatOefeningen\obj\Debug\net8.0\MonitoraatOefeningen.AssemblyInfo.cs
+C:\Users\gabri\OneDrive\Desktop\PXLC#\MonitoraatOefeningen\MonitoraatOefeningen\obj\Debug\net8.0\MonitoraatOefeningen.csproj.CoreCompileInputs.cache
+C:\Users\gabri\OneDrive\Desktop\PXLC#\MonitoraatOefeningen\MonitoraatOefeningen\obj\Debug\net8.0\MonitoraatOefeningen.dll
+C:\Users\gabri\OneDrive\Desktop\PXLC#\MonitoraatOefeningen\MonitoraatOefeningen\obj\Debug\net8.0\refint\MonitoraatOefeningen.dll
+C:\Users\gabri\OneDrive\Desktop\PXLC#\MonitoraatOefeningen\MonitoraatOefeningen\obj\Debug\net8.0\MonitoraatOefeningen.pdb
+C:\Users\gabri\OneDrive\Desktop\PXLC#\MonitoraatOefeningen\MonitoraatOefeningen\obj\Debug\net8.0\MonitoraatOefeningen.genruntimeconfig.cache
+C:\Users\gabri\OneDrive\Desktop\PXLC#\MonitoraatOefeningen\MonitoraatOefeningen\obj\Debug\net8.0\ref\MonitoraatOefeningen.dll

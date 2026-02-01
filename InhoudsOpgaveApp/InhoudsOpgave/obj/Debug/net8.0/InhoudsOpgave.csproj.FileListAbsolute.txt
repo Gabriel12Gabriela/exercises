@@ -1,0 +1,15 @@
+C:\Users\gabri\OneDrive\Desktop\Repos\C-OefeningenClass-Labos\InhoudsOpgaveApp\InhoudsOpgave\bin\Debug\net8.0\InhoudsOpgave.exe
+C:\Users\gabri\OneDrive\Desktop\Repos\C-OefeningenClass-Labos\InhoudsOpgaveApp\InhoudsOpgave\bin\Debug\net8.0\InhoudsOpgave.deps.json
+C:\Users\gabri\OneDrive\Desktop\Repos\C-OefeningenClass-Labos\InhoudsOpgaveApp\InhoudsOpgave\bin\Debug\net8.0\InhoudsOpgave.runtimeconfig.json
+C:\Users\gabri\OneDrive\Desktop\Repos\C-OefeningenClass-Labos\InhoudsOpgaveApp\InhoudsOpgave\bin\Debug\net8.0\InhoudsOpgave.dll
+C:\Users\gabri\OneDrive\Desktop\Repos\C-OefeningenClass-Labos\InhoudsOpgaveApp\InhoudsOpgave\bin\Debug\net8.0\InhoudsOpgave.pdb
+C:\Users\gabri\OneDrive\Desktop\Repos\C-OefeningenClass-Labos\InhoudsOpgaveApp\InhoudsOpgave\obj\Debug\net8.0\InhoudsOpgave.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gabri\OneDrive\Desktop\Repos\C-OefeningenClass-Labos\InhoudsOpgaveApp\InhoudsOpgave\obj\Debug\net8.0\InhoudsOpgave.AssemblyInfoInputs.cache
+C:\Users\gabri\OneDrive\Desktop\Repos\C-OefeningenClass-Labos\InhoudsOpgaveApp\InhoudsOpgave\obj\Debug\net8.0\InhoudsOpgave.AssemblyInfo.cs
+C:\Users\gabri\OneDrive\Desktop\Repos\C-OefeningenClass-Labos\InhoudsOpgaveApp\InhoudsOpgave\obj\Debug\net8.0\InhoudsOpgave.csproj.CoreCompileInputs.cache
+C:\Users\gabri\OneDrive\Desktop\Repos\C-OefeningenClass-Labos\InhoudsOpgaveApp\InhoudsOpgave\obj\Debug\net8.0\InhoudsOpgave.sourcelink.json
+C:\Users\gabri\OneDrive\Desktop\Repos\C-OefeningenClass-Labos\InhoudsOpgaveApp\InhoudsOpgave\obj\Debug\net8.0\InhoudsOpgave.dll
+C:\Users\gabri\OneDrive\Desktop\Repos\C-OefeningenClass-Labos\InhoudsOpgaveApp\InhoudsOpgave\obj\Debug\net8.0\refint\InhoudsOpgave.dll
+C:\Users\gabri\OneDrive\Desktop\Repos\C-OefeningenClass-Labos\InhoudsOpgaveApp\InhoudsOpgave\obj\Debug\net8.0\InhoudsOpgave.pdb
+C:\Users\gabri\OneDrive\Desktop\Repos\C-OefeningenClass-Labos\InhoudsOpgaveApp\InhoudsOpgave\obj\Debug\net8.0\InhoudsOpgave.genruntimeconfig.cache
+C:\Users\gabri\OneDrive\Desktop\Repos\C-OefeningenClass-Labos\InhoudsOpgaveApp\InhoudsOpgave\obj\Debug\net8.0\ref\InhoudsOpgave.dll

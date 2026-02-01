@@ -1,0 +1,66 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\gabri\\OneDrive\\Desktop\\PXLC#\\c#EssentialsProjecten\\CSharpOefeningen\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{04AD08A7-2E00-4326-B716-CA1D1D487D7D}|CSharpOefeningen\\CSharpOefeningen.csproj|c:\\users\\gabri\\onedrive\\desktop\\pxlc#\\c#essentialsprojecten\\csharpoefeningen\\csharpoefeningen\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04AD08A7-2E00-4326-B716-CA1D1D487D7D}|CSharpOefeningen\\CSharpOefeningen.csproj|solutionrelative:csharpoefeningen\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04AD08A7-2E00-4326-B716-CA1D1D487D7D}|CSharpOefeningen\\CSharpOefeningen.csproj|c:\\users\\gabri\\onedrive\\desktop\\pxlc#\\c#essentialsprojecten\\csharpoefeningen\\csharpoefeningen\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04AD08A7-2E00-4326-B716-CA1D1D487D7D}|CSharpOefeningen\\CSharpOefeningen.csproj|solutionrelative:csharpoefeningen\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 334,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3822e751-eb69-4b0e-b301-595a9e4c74d5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\OneDrive\\Desktop\\PXLC#\\c#EssentialsProjecten\\CSharpOefeningen\\CSharpOefeningen\\Class1.cs",
+              "RelativeDocumentMoniker": "CSharpOefeningen\\Class1.cs",
+              "ToolTip": "C:\\Users\\gabri\\OneDrive\\Desktop\\PXLC#\\c#EssentialsProjecten\\CSharpOefeningen\\CSharpOefeningen\\Class1.cs",
+              "RelativeToolTip": "CSharpOefeningen\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAP0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T20:41:12.516Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\OneDrive\\Desktop\\PXLC#\\c#EssentialsProjecten\\CSharpOefeningen\\CSharpOefeningen\\Program.cs",
+              "RelativeDocumentMoniker": "CSharpOefeningen\\Program.cs",
+              "ToolTip": "C:\\Users\\gabri\\OneDrive\\Desktop\\PXLC#\\c#EssentialsProjecten\\CSharpOefeningen\\CSharpOefeningen\\Program.cs",
+              "RelativeToolTip": "CSharpOefeningen\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T20:40:47.519Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

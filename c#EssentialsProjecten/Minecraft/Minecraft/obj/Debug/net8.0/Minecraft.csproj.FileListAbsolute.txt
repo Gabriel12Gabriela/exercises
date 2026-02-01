@@ -1,0 +1,14 @@
+C:\Users\gabri\OneDrive\Desktop\PXLC#\Minecraft\Minecraft\bin\Debug\net8.0\Minecraft.exe
+C:\Users\gabri\OneDrive\Desktop\PXLC#\Minecraft\Minecraft\bin\Debug\net8.0\Minecraft.deps.json
+C:\Users\gabri\OneDrive\Desktop\PXLC#\Minecraft\Minecraft\bin\Debug\net8.0\Minecraft.runtimeconfig.json
+C:\Users\gabri\OneDrive\Desktop\PXLC#\Minecraft\Minecraft\bin\Debug\net8.0\Minecraft.dll
+C:\Users\gabri\OneDrive\Desktop\PXLC#\Minecraft\Minecraft\bin\Debug\net8.0\Minecraft.pdb
+C:\Users\gabri\OneDrive\Desktop\PXLC#\Minecraft\Minecraft\obj\Debug\net8.0\Minecraft.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gabri\OneDrive\Desktop\PXLC#\Minecraft\Minecraft\obj\Debug\net8.0\Minecraft.AssemblyInfoInputs.cache
+C:\Users\gabri\OneDrive\Desktop\PXLC#\Minecraft\Minecraft\obj\Debug\net8.0\Minecraft.AssemblyInfo.cs
+C:\Users\gabri\OneDrive\Desktop\PXLC#\Minecraft\Minecraft\obj\Debug\net8.0\Minecraft.csproj.CoreCompileInputs.cache
+C:\Users\gabri\OneDrive\Desktop\PXLC#\Minecraft\Minecraft\obj\Debug\net8.0\Minecraft.dll
+C:\Users\gabri\OneDrive\Desktop\PXLC#\Minecraft\Minecraft\obj\Debug\net8.0\refint\Minecraft.dll
+C:\Users\gabri\OneDrive\Desktop\PXLC#\Minecraft\Minecraft\obj\Debug\net8.0\Minecraft.pdb
+C:\Users\gabri\OneDrive\Desktop\PXLC#\Minecraft\Minecraft\obj\Debug\net8.0\Minecraft.genruntimeconfig.cache
+C:\Users\gabri\OneDrive\Desktop\PXLC#\Minecraft\Minecraft\obj\Debug\net8.0\ref\Minecraft.dll

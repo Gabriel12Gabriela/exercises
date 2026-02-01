@@ -1,0 +1,14 @@
+C:\Users\gabri\OneDrive\Desktop\PXLC#\ConsoleAp_Leeftijd\ConsoleAp_Leeftijd\bin\Debug\net8.0\ConsoleAp_Leeftijd.exe
+C:\Users\gabri\OneDrive\Desktop\PXLC#\ConsoleAp_Leeftijd\ConsoleAp_Leeftijd\bin\Debug\net8.0\ConsoleAp_Leeftijd.deps.json
+C:\Users\gabri\OneDrive\Desktop\PXLC#\ConsoleAp_Leeftijd\ConsoleAp_Leeftijd\bin\Debug\net8.0\ConsoleAp_Leeftijd.runtimeconfig.json
+C:\Users\gabri\OneDrive\Desktop\PXLC#\ConsoleAp_Leeftijd\ConsoleAp_Leeftijd\bin\Debug\net8.0\ConsoleAp_Leeftijd.dll
+C:\Users\gabri\OneDrive\Desktop\PXLC#\ConsoleAp_Leeftijd\ConsoleAp_Leeftijd\bin\Debug\net8.0\ConsoleAp_Leeftijd.pdb
+C:\Users\gabri\OneDrive\Desktop\PXLC#\ConsoleAp_Leeftijd\ConsoleAp_Leeftijd\obj\Debug\net8.0\ConsoleAp_Leeftijd.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gabri\OneDrive\Desktop\PXLC#\ConsoleAp_Leeftijd\ConsoleAp_Leeftijd\obj\Debug\net8.0\ConsoleAp_Leeftijd.AssemblyInfoInputs.cache
+C:\Users\gabri\OneDrive\Desktop\PXLC#\ConsoleAp_Leeftijd\ConsoleAp_Leeftijd\obj\Debug\net8.0\ConsoleAp_Leeftijd.AssemblyInfo.cs
+C:\Users\gabri\OneDrive\Desktop\PXLC#\ConsoleAp_Leeftijd\ConsoleAp_Leeftijd\obj\Debug\net8.0\ConsoleAp_Leeftijd.csproj.CoreCompileInputs.cache
+C:\Users\gabri\OneDrive\Desktop\PXLC#\ConsoleAp_Leeftijd\ConsoleAp_Leeftijd\obj\Debug\net8.0\ConsoleAp_Leeftijd.dll
+C:\Users\gabri\OneDrive\Desktop\PXLC#\ConsoleAp_Leeftijd\ConsoleAp_Leeftijd\obj\Debug\net8.0\refint\ConsoleAp_Leeftijd.dll
+C:\Users\gabri\OneDrive\Desktop\PXLC#\ConsoleAp_Leeftijd\ConsoleAp_Leeftijd\obj\Debug\net8.0\ConsoleAp_Leeftijd.pdb
+C:\Users\gabri\OneDrive\Desktop\PXLC#\ConsoleAp_Leeftijd\ConsoleAp_Leeftijd\obj\Debug\net8.0\ConsoleAp_Leeftijd.genruntimeconfig.cache
+C:\Users\gabri\OneDrive\Desktop\PXLC#\ConsoleAp_Leeftijd\ConsoleAp_Leeftijd\obj\Debug\net8.0\ref\ConsoleAp_Leeftijd.dll

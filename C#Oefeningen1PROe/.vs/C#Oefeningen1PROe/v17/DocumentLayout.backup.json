@@ -1,0 +1,91 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\gabri\\OneDrive\\Desktop\\PXLC#\\C#Oefeningen1PROe\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7B68046D-E496-4587-89B2-40ADA7A49F1A}|C#Oefeningen1PROe\\C#Oefeningen1PROe.csproj|c:\\users\\gabri\\onedrive\\desktop\\pxlc#\\c#oefeningen1proe\\c#oefeningen1proe\\oefening1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B68046D-E496-4587-89B2-40ADA7A49F1A}|C#Oefeningen1PROe\\C#Oefeningen1PROe.csproj|solutionrelative:c#oefeningen1proe\\oefening1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B68046D-E496-4587-89B2-40ADA7A49F1A}|C#Oefeningen1PROe\\C#Oefeningen1PROe.csproj|c:\\users\\gabri\\onedrive\\desktop\\pxlc#\\c#oefeningen1proe\\c#oefeningen1proe\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B68046D-E496-4587-89B2-40ADA7A49F1A}|C#Oefeningen1PROe\\C#Oefeningen1PROe.csproj|solutionrelative:c#oefeningen1proe\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B68046D-E496-4587-89B2-40ADA7A49F1A}|C#Oefeningen1PROe\\C#Oefeningen1PROe.csproj|c:\\users\\gabri\\onedrive\\desktop\\pxlc#\\c#oefeningen1proe\\c#oefeningen1proe\\ioefening1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B68046D-E496-4587-89B2-40ADA7A49F1A}|C#Oefeningen1PROe\\C#Oefeningen1PROe.csproj|solutionrelative:c#oefeningen1proe\\ioefening1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3822e751-eb69-4b0e-b301-595a9e4c74d5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IOefening1.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\OneDrive\\Desktop\\PXLC#\\C#Oefeningen1PROe\\C#Oefeningen1PROe\\IOefening1.cs",
+              "RelativeDocumentMoniker": "C#Oefeningen1PROe\\IOefening1.cs",
+              "ToolTip": "C:\\Users\\gabri\\OneDrive\\Desktop\\PXLC#\\C#Oefeningen1PROe\\C#Oefeningen1PROe\\IOefening1.cs",
+              "RelativeToolTip": "C#Oefeningen1PROe\\IOefening1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T09:34:20.843Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Oefening1.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\OneDrive\\Desktop\\PXLC#\\C#Oefeningen1PROe\\C#Oefeningen1PROe\\Oefening1.cs",
+              "RelativeDocumentMoniker": "C#Oefeningen1PROe\\Oefening1.cs",
+              "ToolTip": "C:\\Users\\gabri\\OneDrive\\Desktop\\PXLC#\\C#Oefeningen1PROe\\C#Oefeningen1PROe\\Oefening1.cs",
+              "RelativeToolTip": "C#Oefeningen1PROe\\Oefening1.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAADUAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T09:02:47.361Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\OneDrive\\Desktop\\PXLC#\\C#Oefeningen1PROe\\C#Oefeningen1PROe\\Program.cs",
+              "RelativeDocumentMoniker": "C#Oefeningen1PROe\\Program.cs",
+              "ToolTip": "C:\\Users\\gabri\\OneDrive\\Desktop\\PXLC#\\C#Oefeningen1PROe\\C#Oefeningen1PROe\\Program.cs",
+              "RelativeToolTip": "C#Oefeningen1PROe\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T08:37:05.762Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

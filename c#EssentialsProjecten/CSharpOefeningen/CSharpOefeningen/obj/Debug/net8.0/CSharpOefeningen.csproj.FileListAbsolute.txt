@@ -1,0 +1,14 @@
+C:\Users\gabri\OneDrive\Desktop\PXLC#\c#EssentialsProjecten\CSharpOefeningen\CSharpOefeningen\bin\Debug\net8.0\CSharpOefeningen.exe
+C:\Users\gabri\OneDrive\Desktop\PXLC#\c#EssentialsProjecten\CSharpOefeningen\CSharpOefeningen\bin\Debug\net8.0\CSharpOefeningen.deps.json
+C:\Users\gabri\OneDrive\Desktop\PXLC#\c#EssentialsProjecten\CSharpOefeningen\CSharpOefeningen\bin\Debug\net8.0\CSharpOefeningen.runtimeconfig.json
+C:\Users\gabri\OneDrive\Desktop\PXLC#\c#EssentialsProjecten\CSharpOefeningen\CSharpOefeningen\bin\Debug\net8.0\CSharpOefeningen.dll
+C:\Users\gabri\OneDrive\Desktop\PXLC#\c#EssentialsProjecten\CSharpOefeningen\CSharpOefeningen\bin\Debug\net8.0\CSharpOefeningen.pdb
+C:\Users\gabri\OneDrive\Desktop\PXLC#\c#EssentialsProjecten\CSharpOefeningen\CSharpOefeningen\obj\Debug\net8.0\CSharpOefeningen.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gabri\OneDrive\Desktop\PXLC#\c#EssentialsProjecten\CSharpOefeningen\CSharpOefeningen\obj\Debug\net8.0\CSharpOefeningen.AssemblyInfoInputs.cache
+C:\Users\gabri\OneDrive\Desktop\PXLC#\c#EssentialsProjecten\CSharpOefeningen\CSharpOefeningen\obj\Debug\net8.0\CSharpOefeningen.AssemblyInfo.cs
+C:\Users\gabri\OneDrive\Desktop\PXLC#\c#EssentialsProjecten\CSharpOefeningen\CSharpOefeningen\obj\Debug\net8.0\CSharpOefeningen.csproj.CoreCompileInputs.cache
+C:\Users\gabri\OneDrive\Desktop\PXLC#\c#EssentialsProjecten\CSharpOefeningen\CSharpOefeningen\obj\Debug\net8.0\CSharpOefeningen.dll
+C:\Users\gabri\OneDrive\Desktop\PXLC#\c#EssentialsProjecten\CSharpOefeningen\CSharpOefeningen\obj\Debug\net8.0\refint\CSharpOefeningen.dll
+C:\Users\gabri\OneDrive\Desktop\PXLC#\c#EssentialsProjecten\CSharpOefeningen\CSharpOefeningen\obj\Debug\net8.0\CSharpOefeningen.pdb
+C:\Users\gabri\OneDrive\Desktop\PXLC#\c#EssentialsProjecten\CSharpOefeningen\CSharpOefeningen\obj\Debug\net8.0\CSharpOefeningen.genruntimeconfig.cache
+C:\Users\gabri\OneDrive\Desktop\PXLC#\c#EssentialsProjecten\CSharpOefeningen\CSharpOefeningen\obj\Debug\net8.0\ref\CSharpOefeningen.dll

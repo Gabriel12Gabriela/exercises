@@ -1,0 +1,29 @@
+C:\Users\gabri\OneDrive\Desktop\PersonalProjects\C# PROGRAMING\SnelsteAtleet\SnelsteAtleet\obj\Debug\net8.0\SnelsteAtleet.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gabri\OneDrive\Desktop\PersonalProjects\C# PROGRAMING\SnelsteAtleet\SnelsteAtleet\obj\Debug\net8.0\SnelsteAtleet.AssemblyInfoInputs.cache
+C:\Users\gabri\OneDrive\Desktop\PersonalProjects\C# PROGRAMING\SnelsteAtleet\SnelsteAtleet\obj\Debug\net8.0\SnelsteAtleet.AssemblyInfo.cs
+C:\Users\gabri\OneDrive\Desktop\PersonalProjects\C# PROGRAMING\SnelsteAtleet\SnelsteAtleet\obj\Debug\net8.0\SnelsteAtleet.csproj.CoreCompileInputs.cache
+C:\Users\gabri\OneDrive\Desktop\PersonalProjects\C# PROGRAMING\SnelsteAtleet\SnelsteAtleet\bin\Debug\net8.0\SnelsteAtleet.exe
+C:\Users\gabri\OneDrive\Desktop\PersonalProjects\C# PROGRAMING\SnelsteAtleet\SnelsteAtleet\bin\Debug\net8.0\SnelsteAtleet.deps.json
+C:\Users\gabri\OneDrive\Desktop\PersonalProjects\C# PROGRAMING\SnelsteAtleet\SnelsteAtleet\bin\Debug\net8.0\SnelsteAtleet.runtimeconfig.json
+C:\Users\gabri\OneDrive\Desktop\PersonalProjects\C# PROGRAMING\SnelsteAtleet\SnelsteAtleet\bin\Debug\net8.0\SnelsteAtleet.dll
+C:\Users\gabri\OneDrive\Desktop\PersonalProjects\C# PROGRAMING\SnelsteAtleet\SnelsteAtleet\bin\Debug\net8.0\SnelsteAtleet.pdb
+C:\Users\gabri\OneDrive\Desktop\PersonalProjects\C# PROGRAMING\SnelsteAtleet\SnelsteAtleet\obj\Debug\net8.0\SnelsteAtleet.dll
+C:\Users\gabri\OneDrive\Desktop\PersonalProjects\C# PROGRAMING\SnelsteAtleet\SnelsteAtleet\obj\Debug\net8.0\refint\SnelsteAtleet.dll
+C:\Users\gabri\OneDrive\Desktop\PersonalProjects\C# PROGRAMING\SnelsteAtleet\SnelsteAtleet\obj\Debug\net8.0\SnelsteAtleet.pdb
+C:\Users\gabri\OneDrive\Desktop\PersonalProjects\C# PROGRAMING\SnelsteAtleet\SnelsteAtleet\obj\Debug\net8.0\SnelsteAtleet.genruntimeconfig.cache
+C:\Users\gabri\OneDrive\Desktop\PersonalProjects\C# PROGRAMING\SnelsteAtleet\SnelsteAtleet\obj\Debug\net8.0\ref\SnelsteAtleet.dll
+C:\Users\gabri\OneDrive\Desktop\Repos\C-OefeningenClass-Labos\SnelsteAtleet\SnelsteAtleet\bin\Debug\net8.0\SnelsteAtleet.exe
+C:\Users\gabri\OneDrive\Desktop\Repos\C-OefeningenClass-Labos\SnelsteAtleet\SnelsteAtleet\bin\Debug\net8.0\SnelsteAtleet.deps.json
+C:\Users\gabri\OneDrive\Desktop\Repos\C-OefeningenClass-Labos\SnelsteAtleet\SnelsteAtleet\bin\Debug\net8.0\SnelsteAtleet.runtimeconfig.json
+C:\Users\gabri\OneDrive\Desktop\Repos\C-OefeningenClass-Labos\SnelsteAtleet\SnelsteAtleet\bin\Debug\net8.0\SnelsteAtleet.dll
+C:\Users\gabri\OneDrive\Desktop\Repos\C-OefeningenClass-Labos\SnelsteAtleet\SnelsteAtleet\bin\Debug\net8.0\SnelsteAtleet.pdb
+C:\Users\gabri\OneDrive\Desktop\Repos\C-OefeningenClass-Labos\SnelsteAtleet\SnelsteAtleet\obj\Debug\net8.0\SnelsteAtleet.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gabri\OneDrive\Desktop\Repos\C-OefeningenClass-Labos\SnelsteAtleet\SnelsteAtleet\obj\Debug\net8.0\SnelsteAtleet.AssemblyInfoInputs.cache
+C:\Users\gabri\OneDrive\Desktop\Repos\C-OefeningenClass-Labos\SnelsteAtleet\SnelsteAtleet\obj\Debug\net8.0\SnelsteAtleet.AssemblyInfo.cs
+C:\Users\gabri\OneDrive\Desktop\Repos\C-OefeningenClass-Labos\SnelsteAtleet\SnelsteAtleet\obj\Debug\net8.0\SnelsteAtleet.csproj.CoreCompileInputs.cache
+C:\Users\gabri\OneDrive\Desktop\Repos\C-OefeningenClass-Labos\SnelsteAtleet\SnelsteAtleet\obj\Debug\net8.0\SnelsteAtleet.sourcelink.json
+C:\Users\gabri\OneDrive\Desktop\Repos\C-OefeningenClass-Labos\SnelsteAtleet\SnelsteAtleet\obj\Debug\net8.0\SnelsteAtleet.dll
+C:\Users\gabri\OneDrive\Desktop\Repos\C-OefeningenClass-Labos\SnelsteAtleet\SnelsteAtleet\obj\Debug\net8.0\refint\SnelsteAtleet.dll
+C:\Users\gabri\OneDrive\Desktop\Repos\C-OefeningenClass-Labos\SnelsteAtleet\SnelsteAtleet\obj\Debug\net8.0\SnelsteAtleet.pdb
+C:\Users\gabri\OneDrive\Desktop\Repos\C-OefeningenClass-Labos\SnelsteAtleet\SnelsteAtleet\obj\Debug\net8.0\SnelsteAtleet.genruntimeconfig.cache
+C:\Users\gabri\OneDrive\Desktop\Repos\C-OefeningenClass-Labos\SnelsteAtleet\SnelsteAtleet\obj\Debug\net8.0\ref\SnelsteAtleet.dll

@@ -1,0 +1,11 @@
+C:\Users\gabri\OneDrive\Desktop\PXLC#\MinecraftRefactor\axe\bin\Debug\net8.0\axe.deps.json
+C:\Users\gabri\OneDrive\Desktop\PXLC#\MinecraftRefactor\axe\bin\Debug\net8.0\axe.dll
+C:\Users\gabri\OneDrive\Desktop\PXLC#\MinecraftRefactor\axe\bin\Debug\net8.0\axe.pdb
+C:\Users\gabri\OneDrive\Desktop\PXLC#\MinecraftRefactor\axe\obj\Debug\net8.0\axe.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gabri\OneDrive\Desktop\PXLC#\MinecraftRefactor\axe\obj\Debug\net8.0\axe.AssemblyInfoInputs.cache
+C:\Users\gabri\OneDrive\Desktop\PXLC#\MinecraftRefactor\axe\obj\Debug\net8.0\axe.AssemblyInfo.cs
+C:\Users\gabri\OneDrive\Desktop\PXLC#\MinecraftRefactor\axe\obj\Debug\net8.0\axe.csproj.CoreCompileInputs.cache
+C:\Users\gabri\OneDrive\Desktop\PXLC#\MinecraftRefactor\axe\obj\Debug\net8.0\axe.dll
+C:\Users\gabri\OneDrive\Desktop\PXLC#\MinecraftRefactor\axe\obj\Debug\net8.0\refint\axe.dll
+C:\Users\gabri\OneDrive\Desktop\PXLC#\MinecraftRefactor\axe\obj\Debug\net8.0\axe.pdb
+C:\Users\gabri\OneDrive\Desktop\PXLC#\MinecraftRefactor\axe\obj\Debug\net8.0\ref\axe.dll
